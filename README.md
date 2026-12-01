@@ -45,7 +45,7 @@ A Hijri month has 29 or 30 days: of the 3,612 months in the file, 1,695 have 29 
 - **Umm al-Qura** is the calendar Saudi Arabia uses for civil purposes. It is computed in advance from astronomical rules. The dates here come from the Umm al-Qura table in ICU (the date library built into browsers and Node.js), version 78.2.
 - **Religious dates are set by moon sighting.** The start of Ramadan, Eid al-Fitr and Eid al-Adha is announced after the new moon is sighted, in most countries including Saudi Arabia. The real day can be one day earlier or later than the date in this file, and can differ between countries.
 - The rules behind the Umm al-Qura calendar have changed over time. For older years the table may not match the calendar that was printed at the time.
-- **No year has been checked against the official Umm al-Qura calendar yet**, so every row has `verified = false`. A year is marked `true` only after such a check; the source and date will be written here.
+- **Checked on 1 December 2026** against the official Umm al-Qura converter of King Abdulaziz City for Science and Technology ([ummulqura.org.sa](https://www.ummulqura.org.sa/converter)): for 1446, 1447 and 1448 AH, the Gregorian dates of 1 Muharram, 1 Ramadan, 1 Shawwal and 10 Dhu al-Hijjah all matched. These three years have `verified = true`; all other years are `false`.
 - An Islamic day starts at sunset. This file counts days from midnight to midnight, like the Gregorian day.
 
 ## Files
@@ -65,7 +65,7 @@ A Hijri month has 29 or 30 days: of the 3,612 months in the file, 1,695 have 29 
 - `month_name_arabic`: the month name in Arabic script.
 - `days`: length of the month or year. `gregorian_start`, `gregorian_end`: first and last Gregorian date.
 - `new_year_gregorian`, `ramadan_start`, `eid_al_fitr`, `eid_al_adha`: Gregorian dates of 1 Muharram, 1 Ramadan, 1 Shawwal and 10 Dhu al-Hijjah in that Hijri year.
-- `verified`: `true` only for years checked against the official Umm al-Qura calendar (none yet).
+- `verified`: `true` for years whose four key dates (1 Muharram, 1 Ramadan, 1 Shawwal, 10 Dhu al-Hijjah) matched the official Umm al-Qura converter (1446 to 1448 AH). The other days of those years were not compared one by one.
 
 ## Method
 

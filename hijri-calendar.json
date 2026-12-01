@@ -8,7 +8,11 @@
     1300,
     1600
   ],
-  "verified": [],
+  "verified": [
+    1446,
+    1447,
+    1448
+  ],
   "years": [
     {
       "year": 1300,
@@ -15780,7 +15784,7 @@
     },
     {
       "year": 1446,
-      "verified": false,
+      "verified": true,
       "months": [
         {
           "month": 1,
@@ -15888,7 +15892,7 @@
     },
     {
       "year": 1447,
-      "verified": false,
+      "verified": true,
       "months": [
         {
           "month": 1,
@@ -15996,7 +16000,7 @@
     },
     {
       "year": 1448,
-      "verified": false,
+      "verified": true,
       "months": [
         {
           "month": 1,
