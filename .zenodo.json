@@ -1,0 +1,27 @@
+{
+  "upload_type": "dataset",
+  "title": "Hijri Calendar (Umm al-Qura) to Gregorian 1300-1600 AH (1882-2174 AD)",
+  "description": "<p>Every day from 1 Muharram 1300 AH (12 November 1882) to the last day of Dhu al-Hijjah 1600 AH (25 November 2174) in the Umm al-Qura Hijri calendar, with its Gregorian date. Also included: the length and Gregorian dates of every Hijri month, and for every Hijri year the Gregorian dates of the Islamic New Year, the first day of Ramadan, Eid al-Fitr and Eid al-Adha. Month names are given in English and Arabic.</p><p>Source: ToolWix, <a href=\"https://toolwix.com/date-converter/\">Date Converter</a>. Dataset card, method and sources: README.md.</p>",
+  "creators": [
+    {
+      "name": "ToolWix"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "hijri-calendar",
+    "islamic-calendar",
+    "umm-al-qura",
+    "ramadan",
+    "date-conversion",
+    "calendar"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://toolwix.com/date-converter/",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    }
+  ]
+}
